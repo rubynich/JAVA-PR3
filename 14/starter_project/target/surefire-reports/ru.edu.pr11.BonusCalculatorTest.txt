@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: ru.edu.pr11.BonusCalculatorTest
+-------------------------------------------------------------------------------
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 s -- in ru.edu.pr11.BonusCalculatorTest
