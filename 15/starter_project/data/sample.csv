@@ -1,0 +1,12 @@
+type;recipient;message
+EMAIL;user@example.com;Meeting moved
+SMS;+79990000000;Code 1234
+INTERNAL;u-100;Task updated
+PUSH;dev-abc123;Build finished
+EMAIL;bad-address;Short notice
+EMAIL;bad-address;This message is deliberately longer than thirty-five characters
+;user@example.com;No type
+EMAIL;;No recipient
+EMAIL;user@example.com;
+XMPP;user@example.com;Unknown type
+EMAIL;user@example.com;Too;many;columns
